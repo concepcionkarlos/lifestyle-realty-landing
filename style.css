@@ -52,6 +52,10 @@
 html {
     scroll-behavior: smooth;
     font-size: 16px;
+    overflow-x: hidden;
+    /* Prevent font-size inflation in landscape on iOS */
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
 }
 
 body {
@@ -69,6 +73,15 @@ img {
     display: block;
     max-width: 100%;
     height: auto;
+}
+
+/* Minimum 44×44px touch target for all interactive elements */
+a, button, [role="button"], input[type="submit"], select {
+    -webkit-tap-highlight-color: transparent;
+}
+button, .btn, .slider-btn, .lang-btn, .nav-hamburger {
+    min-height: 44px;
+    min-width: 44px;
 }
 
 a {
@@ -1094,6 +1107,8 @@ address { font-style: normal; }
 .testimonials-track {
     display: flex;
     transition: transform 0.6s var(--ease-out);
+    will-change: transform;
+    touch-action: pan-y;
 }
 
 .testimonial-slide { min-width: 100%; padding: 0 12px; }
@@ -1500,9 +1515,7 @@ address { font-style: normal; }
 
     .why-layout { gap: 52px; }
 
-    .services-panels {
-        grid-template-columns: 1fr;
-    }
+    .services-panels { grid-template-columns: 1fr; }
     .services-divider {
         flex-direction: row;
         padding: 24px 44px;
@@ -1526,68 +1539,128 @@ address { font-style: normal; }
 @media (max-width: 768px) {
     :root { --section: 64px; --pad-x: 20px; }
 
-    /* Nav */
+    /* ---- Navbar ---- */
     .nav-hamburger { display: flex; }
+
+    /* Show logo + lang toggle + hamburger in a row */
+    .nav-container { gap: 10px; }
 
     .nav-links {
         position: fixed;
         top: 0;
         right: -100%;
+        /* dvh falls back to vh on older browsers */
         height: 100vh;
-        width: 272px;
+        height: 100dvh;
+        width: min(280px, 82vw);
         background: var(--dark);
         flex-direction: column;
         justify-content: center;
         align-items: flex-start;
-        padding: 80px 32px;
-        gap: 26px;
+        padding: 88px 32px 40px;
+        gap: 4px;
         transition: right 0.4s var(--ease);
         border-left: 1px solid rgba(201,168,76,0.14);
         z-index: 800;
+        overflow-y: auto;
     }
     .nav-links.open { right: 0; }
-    .nav-links a { font-size: 0.78rem; }
 
-    /* Hero */
+    /* Generous touch targets inside the drawer */
+    .nav-links a {
+        font-size: 0.82rem;
+        letter-spacing: 0.18em;
+        padding: 11px 0;
+        width: 100%;
+    }
+    .nav-links .nav-cta {
+        margin-top: 16px;
+        padding: 12px 22px;
+        width: auto;
+    }
+
+    /* ---- Hero ---- */
     .hero-content {
         grid-template-columns: 1fr;
-        padding-top: 78px;
+        padding-top: 88px;
+        padding-bottom: 32px;
         gap: 0;
+        text-align: center;
     }
+    .hero-text { max-width: 100%; }
+
+    /* Hide decorative left-line on eyebrow when centered */
+    .hero-eyebrow {
+        justify-content: center;
+    }
+    .hero-eyebrow::before { display: none; }
+
     .hero-agent { display: none; }
-    .hero-headline { font-size: 2.6rem; }
+    .hero-headline { font-size: clamp(2.2rem, 9vw, 3rem); }
+    .hero-tagline { font-size: 0.88rem; max-width: 480px; margin: 0 auto 36px; }
+    .hero-actions { justify-content: center; gap: 12px; }
+
+    /* Stats — 2 × 2 grid, hide all vertical dividers */
     .hero-stats { flex-wrap: wrap; }
-    .stat-item { min-width: 50%; flex: none; padding: 20px 8px; }
-    .stat-divider:nth-child(6) { display: none; }
+    .stat-item {
+        min-width: 50%;
+        flex: none;
+        padding: 22px 8px;
+        border-bottom: 1px solid rgba(201,168,76,0.08);
+    }
+    .stat-divider { display: none; }
 
-    /* About */
+    /* ---- About ---- */
     .about-grid { grid-template-columns: 1fr; gap: 0; }
-    .about-images { height: 400px; margin-bottom: 48px; }
+    .about-images { height: 380px; margin-bottom: 52px; }
     .about-accent-box { left: 0; }
+    .gold-rule { margin: 20px 0 22px; }
 
-    /* Properties */
-    .properties-grid { grid-template-columns: 1fr; }
+    /* ---- Properties ---- */
+    .properties-grid { grid-template-columns: 1fr; gap: 20px; }
+    .property-visual { height: 210px; }
 
-    /* Why */
+    /* ---- Why ---- */
     .why-layout { grid-template-columns: 1fr; gap: 40px; }
-    .why-cards { grid-template-columns: 1fr; }
+    /* Keep 2-col cards at this breakpoint — collapses further at 480px */
+    .why-cards { grid-template-columns: 1fr 1fr; gap: 14px; }
+    .why-card { padding: 22px 18px; }
+    .why-desc { max-width: 100%; }
 
-    /* Services */
-    .services-panel { padding: 36px 22px; }
+    /* ---- Services ---- */
+    .services-panel { padding: 36px 24px; }
+    .panel-list li { font-size: 0.88rem; }
 
-    /* Contact */
-    .contact-grid { grid-template-columns: 1fr; gap: 48px; }
+    /* ---- Testimonials ---- */
+    .testimonial-card { padding: 32px 20px; }
+    .testimonial-card blockquote { font-size: 1.05rem; }
+
+    /* ---- Contact ---- */
+    .contact-grid { grid-template-columns: 1fr; gap: 44px; }
     .form-row { grid-template-columns: 1fr; }
     .contact-agent-img { display: none; }
 
-    /* Testimonials */
-    .testimonial-card { padding: 32px 22px; }
-    .testimonial-card blockquote { font-size: 1.08rem; }
+    /*
+     * iOS zoom prevention:
+     * iOS Safari zooms in when an input's font-size is < 16px.
+     * Override to 1rem (16px) on mobile only.
+     */
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        font-size: 1rem;
+        padding: 13px 15px;
+    }
 
-    /* Footer */
+    /* ---- Footer ---- */
+    .footer-top { padding: 52px 0 40px; }
     .footer-grid { grid-template-columns: 1fr; gap: 32px; }
     .footer-brand { grid-column: auto; }
-    .footer-bottom .container { flex-direction: column; text-align: center; }
+    .footer-bottom .container {
+        flex-direction: column;
+        text-align: center;
+        gap: 5px;
+    }
 }
 
 
@@ -1595,9 +1668,60 @@ address { font-style: normal; }
    RESPONSIVE — SMALL MOBILE  (≤ 480px)
 ================================================================ */
 @media (max-width: 480px) {
+    :root { --pad-x: 16px; }
+
     .hero-headline { font-size: 2.1rem; }
     .hero-actions { flex-direction: column; }
     .hero-actions .btn { width: 100%; text-align: center; }
     .section-title { font-size: 1.85rem; }
-    .about-images { height: 340px; }
+    .about-images { height: 320px; }
+
+    /* Why: single column on small screens */
+    .why-cards { grid-template-columns: 1fr; }
+
+    /* Full-width CTAs in service panels */
+    .services-panel .btn { width: 100%; text-align: center; }
+
+    /* Tighter stat numbers */
+    .stat-item { padding: 18px 4px; }
+    .stat-number { font-size: 2.2rem; }
+
+    /* Property cards: slightly reduced info padding */
+    .property-info { padding: 18px 18px 14px; }
+}
+
+
+/* ================================================================
+   RESPONSIVE — EXTRA SMALL  (≤ 360px)
+================================================================ */
+@media (max-width: 360px) {
+    :root { --pad-x: 14px; }
+
+    .nav-container { height: 64px; }
+    .nav-logo img { height: 40px; }
+    .hero-headline { font-size: 1.9rem; }
+    .section-title { font-size: 1.65rem; }
+    .stat-number { font-size: 2rem; }
+}
+
+
+/* ================================================================
+   SAFE AREA INSETS  (notch + home indicator: iPhone X+, Android)
+================================================================ */
+@supports (padding-left: env(safe-area-inset-left)) {
+    /* Navbar respects side notches in landscape */
+    .nav-container {
+        padding-left:  max(var(--pad-x), env(safe-area-inset-left));
+        padding-right: max(var(--pad-x), env(safe-area-inset-right));
+    }
+
+    /* Mobile drawer avoids home-indicator at the bottom */
+    .nav-links {
+        padding-bottom: max(40px, calc(40px + env(safe-area-inset-bottom)));
+    }
+
+    /* Footer clears home-indicator */
+    .footer-bottom {
+        padding-bottom: max(18px, calc(18px + env(safe-area-inset-bottom)));
+    }
 }
