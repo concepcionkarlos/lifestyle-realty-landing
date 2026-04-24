@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Aime Guerra – Agente de Bienes Raíces | Lifestyle International Realty. Especialista en propiedades de lujo en Miami y el sur de la Florida." />
+    <title>Aime Guerra | Lifestyle International Realty</title>
+
+    <!-- Google Fonts: Cormorant Garamond for elegance, Montserrat for clarity -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- ============================================================
+         HEADER / NAVBAR
+         Fixed. Transparent over the hero, dark background on scroll.
+    ============================================================ -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+
+            <a href="#inicio" class="nav-logo" aria-label="Lifestyle International Realty – Inicio">
+                <img src="Logo.PNG" alt="Lifestyle International Realty" />
+            </a>
+
+            <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+                <a href="#sobre-mi"    data-i18n="nav-about">Sobre Mí</a>
+                <a href="#propiedades" data-i18n="nav-properties">Propiedades</a>
+                <a href="#por-que-yo"  data-i18n="nav-why">Mi Diferencia</a>
+                <a href="#servicios"   data-i18n="nav-services">Servicios</a>
+                <a href="#testimonios" data-i18n="nav-testimonials">Clientes</a>
+                <a href="#contacto" class="nav-cta" data-i18n="nav-contact">Consulta Gratis</a>
+            </nav>
+
+            <!-- Language toggle: ES | EN -->
+            <div class="lang-toggle" id="langToggle" role="group" aria-label="Seleccionar idioma / Select language">
+                <button type="button" class="lang-btn active" data-lang="es" aria-pressed="true">ES</button>
+                <span class="lang-sep" aria-hidden="true">|</span>
+                <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+            </div>
+
+            <button type="button" class="nav-hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- ============================================================
+             HERO SECTION
+             Full-height. Agent with luxury property as background.
+             Left: headline + CTA. Right: floating portrait card.
+        ============================================================ -->
+        <section class="hero" id="inicio" aria-label="Inicio">
+
+            <div class="hero-bg" aria-hidden="true">
+                <img src="3C18D90B-6FF1-4CA2-A940-B8BA1539F5C1_1_105_c.jpeg"
+                     alt="Aime Guerra frente a una propiedad de lujo en Miami" />
+                <div class="hero-overlay"></div>
+            </div>
+
+            <div class="hero-content">
+
+                <div class="hero-text reveal">
+                    <p class="hero-eyebrow" data-i18n="hero-eyebrow">Lifestyle International Realty</p>
+                    <h1 class="hero-headline" data-i18n-html="hero-headline">
+                        Tu Próximo Hogar<br>
+                        <em>Te Está Esperando</em>
+                    </h1>
+                    <p class="hero-tagline" data-i18n-html="hero-tagline">
+                        Mi misión es acompañarte a encontrar más que una propiedad:<br>
+                        un lugar donde construir tu historia.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#contacto" class="btn btn-gold" data-i18n="hero-btn-consult">Agenda tu Consulta</a>
+                        <a href="#propiedades" class="btn btn-outline" data-i18n="hero-btn-properties">Ver Propiedades</a>
+                    </div>
+                </div>
+
+                <!-- Floating agent portrait card -->
+                <aside class="hero-agent reveal-right" aria-label="Agente">
+                    <div class="hero-agent-card">
+                        <img src="85E2D3D0-4A0C-47D3-89FE-FC33B8E45345_1_105_c.jpeg"
+                             alt="Aime Guerra – Agente de Bienes Raíces" />
+                        <div class="hero-agent-info">
+                            <strong>Aime Guerra</strong>
+                            <span data-i18n="hero-agent-title">Agente Licenciada &middot; Miami, FL</span>
+                        </div>
+                    </div>
+                </aside>
+
+            </div>
+
+            <!-- Stats strip pinned to the bottom of the hero -->
+            <div class="hero-stats" aria-label="Estadísticas">
+                <div class="stat-item">
+                    <div class="stat-value">
+                        <span class="stat-number" data-target="150">0</span><span class="stat-suffix">+</span>
+                    </div>
+                    <p data-i18n="stat-sold">Propiedades Vendidas</p>
+                </div>
+                <div class="stat-divider" aria-hidden="true"></div>
+                <div class="stat-item">
+                    <div class="stat-value">
+                        <span class="stat-number" data-target="8">0</span><span class="stat-suffix">+</span>
+                    </div>
+                    <p data-i18n="stat-experience">Años de Experiencia</p>
+                </div>
+                <div class="stat-divider" aria-hidden="true"></div>
+                <div class="stat-item">
+                    <div class="stat-value">
+                        <span class="stat-number" data-target="98">0</span><span class="stat-suffix">%</span>
+                    </div>
+                    <p data-i18n="stat-satisfied">Clientes Satisfechos</p>
+                </div>
+                <div class="stat-divider" aria-hidden="true"></div>
+                <div class="stat-item">
+                    <div class="stat-value">
+                        <span class="stat-number" data-target="40">0</span><span class="stat-suffix">M+</span>
+                    </div>
+                    <p data-i18n="stat-sales">En Ventas Totales</p>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- ============================================================
+             ABOUT SECTION
+             Stacked dual-image layout on left, biography on right.
+        ============================================================ -->
+        <section class="about" id="sobre-mi" aria-label="Sobre Aime Guerra">
+            <div class="container">
+                <div class="about-grid">
+
+                    <!-- Layered photo composition -->
+                    <div class="about-images reveal-left" aria-hidden="true">
+                        <div class="about-img-primary">
+                            <img src="10076C97-BBD0-4401-ACA3-399810316839_1_105_c.jpeg"
+                                 alt="Aime Guerra, agente profesional" />
+                        </div>
+                        <div class="about-img-secondary">
+                            <img src="49A01F5E-CA54-421E-9373-D8F766E4AA6D_1_105_c.jpeg"
+                                 alt="Aime Guerra" />
+                        </div>
+                        <div class="about-accent-box">
+                            <span class="accent-number">8+</span>
+                            <span class="accent-label" data-i18n-html="about-accent">Años Sirviendo<br>a la Comunidad</span>
+                        </div>
+                    </div>
+
+                    <!-- Biography content -->
+                    <div class="about-content reveal-right">
+                        <p class="section-label" data-i18n="about-label">Sobre Mí</p>
+                        <h2 class="section-title" data-i18n-html="about-title">Con Dedicación,<br><em>Contigo en Cada Paso</em></h2>
+                        <div class="gold-rule"></div>
+
+                        <p class="about-text" data-i18n="about-text-1">
+                            Soy Aime Guerra, agente de bienes raíces licenciada con Lifestyle International Realty,
+                            especializada en propiedades residenciales y de lujo en el sur de la Florida.
+                            Mi trabajo no termina con la firma de un contrato — comienza ahí.
+                        </p>
+                        <p class="about-text" data-i18n="about-text-2">
+                            Nacida de la pasión por conectar familias con el hogar que merecen,
+                            he construido mi reputación sobre la confianza, la transparencia y resultados reales.
+                            Hablo tu idioma — literalmente y en cada aspecto del proceso.
+                        </p>
+
+                        <blockquote class="about-quote" data-i18n="about-quote">
+                            "Con confianza, claridad y dedicación, estoy contigo en cada paso."
+                        </blockquote>
+
+                        <ul class="about-credentials" aria-label="Credenciales">
+                            <li class="credential">
+                                <span class="credential-mark" aria-hidden="true">✦</span>
+                                <div>
+                                    <strong data-i18n="cred-1-title">Agente Licenciada en Florida</strong>
+                                    <span data-i18n="cred-1-sub">Licencia activa y en regla</span>
+                                </div>
+                            </li>
+                            <li class="credential">
+                                <span class="credential-mark" aria-hidden="true">✦</span>
+                                <div>
+                                    <strong data-i18n="cred-2-title">Miembro de la NAR</strong>
+                                    <span data-i18n="cred-2-sub">National Association of Realtors</span>
+                                </div>
+                            </li>
+                            <li class="credential">
+                                <span class="credential-mark" aria-hidden="true">✦</span>
+                                <div>
+                                    <strong data-i18n="cred-3-title">Especialista Bilingüe</strong>
+                                    <span data-i18n="cred-3-sub">Español e inglés &middot; Comunidad latina</span>
+                                </div>
+                            </li>
+                        </ul>
+
+                        <a href="#contacto" class="btn btn-dark" data-i18n="about-btn">Habla conmigo hoy</a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ============================================================
+             FEATURED PROPERTIES SECTION
+             Three luxury listing cards. CSS-composed imagery for visual depth.
+        ============================================================ -->
+        <section class="properties" id="propiedades" aria-label="Propiedades destacadas">
+            <div class="container">
+
+                <header class="section-header reveal">
+                    <p class="section-label" data-i18n="prop-label">Portafolio Exclusivo</p>
+                    <h2 class="section-title" data-i18n-html="prop-title">Propiedades<br><em>Destacadas</em></h2>
+                    <p class="section-subtitle" data-i18n="prop-subtitle">
+                        Cada propiedad cuenta una historia. Aquí algunas de las que hemos hecho realidad.
+                    </p>
+                </header>
+
+                <div class="properties-grid">
+
+                    <article class="property-card reveal delay-0">
+                        <div class="property-visual property-visual--1">
+                            <div class="property-overlay" aria-hidden="true"></div>
+                            <span class="property-badge" data-i18n="prop-badge-sale">En Venta</span>
+                            <p class="property-price">$1,250,000</p>
+                        </div>
+                        <div class="property-info">
+                            <h3 data-i18n="prop-1-title">Casa de Lujo en Coral Gables</h3>
+                            <p class="property-location" data-i18n="prop-1-location">Coral Gables, Miami &middot; FL</p>
+                            <ul class="property-specs" aria-label="Características">
+                                <li data-i18n="prop-1-spec-1">4 Hab.</li>
+                                <li data-i18n="prop-1-spec-2">3 Baños</li>
+                                <li>3,200 sqft</li>
+                                <li data-i18n="prop-1-spec-4">Piscina</li>
+                            </ul>
+                            <a href="#contacto" class="property-link" data-i18n="prop-link">Solicitar Información →</a>
+                        </div>
+                    </article>
+
+                    <article class="property-card reveal delay-2">
+                        <div class="property-visual property-visual--2">
+                            <div class="property-overlay" aria-hidden="true"></div>
+                            <span class="property-badge property-badge--sold" data-i18n="prop-badge-sold">Vendida</span>
+                            <p class="property-price">$875,000</p>
+                        </div>
+                        <div class="property-info">
+                            <h3 data-i18n="prop-2-title">Penthouse con Vista al Mar</h3>
+                            <p class="property-location" data-i18n="prop-2-location">Brickell, Miami &middot; FL</p>
+                            <ul class="property-specs" aria-label="Características">
+                                <li data-i18n="prop-2-spec-1">2 Hab.</li>
+                                <li data-i18n="prop-2-spec-2">2 Baños</li>
+                                <li>1,800 sqft</li>
+                                <li data-i18n="prop-2-spec-4">Terraza</li>
+                            </ul>
+                            <a href="#contacto" class="property-link" data-i18n="prop-link">Solicitar Información →</a>
+                        </div>
+                    </article>
+
+                    <article class="property-card reveal delay-4">
+                        <div class="property-visual property-visual--3">
+                            <div class="property-overlay" aria-hidden="true"></div>
+                            <span class="property-badge" data-i18n="prop-badge-sale">En Venta</span>
+                            <p class="property-price">$2,100,000</p>
+                        </div>
+                        <div class="property-info">
+                            <h3 data-i18n="prop-3-title">Villa Frente al Canal</h3>
+                            <p class="property-location" data-i18n="prop-3-location">Miami Beach &middot; FL</p>
+                            <ul class="property-specs" aria-label="Características">
+                                <li data-i18n="prop-3-spec-1">5 Hab.</li>
+                                <li data-i18n="prop-3-spec-2">4.5 Baños</li>
+                                <li>4,600 sqft</li>
+                                <li data-i18n="prop-3-spec-4">Muelle</li>
+                            </ul>
+                            <a href="#contacto" class="property-link" data-i18n="prop-link">Solicitar Información →</a>
+                        </div>
+                    </article>
+
+                </div>
+
+                <div class="properties-cta reveal">
+                    <a href="#contacto" class="btn btn-gold" data-i18n="prop-btn">Consultar Disponibilidad</a>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ============================================================
+             WHY WORK WITH ME SECTION
+             Dark overlay on agent photo. Four differentiator cards.
+        ============================================================ -->
+        <section class="why" id="por-que-yo" aria-label="Por qué elegir a Aime Guerra">
+
+            <div class="why-bg" aria-hidden="true">
+                <img src="D0B95AAE-9312-476B-B141-0C7AC27C429A_1_105_c.jpeg" alt="" />
+                <div class="why-overlay"></div>
+            </div>
+
+            <div class="container">
+                <div class="why-layout">
+
+                    <div class="why-intro reveal">
+                        <p class="section-label section-label--light" data-i18n="why-label">Mi Diferencia</p>
+                        <h2 class="section-title section-title--light" data-i18n-html="why-title">
+                            ¿Por qué elegir<br><em>a Aime Guerra?</em>
+                        </h2>
+                        <div class="gold-rule"></div>
+                        <p class="why-desc" data-i18n="why-desc">
+                            No soy solo tu agente. Soy tu aliada, tu traductora del proceso
+                            y la persona que se preocupa genuinamente por tu bienestar —
+                            antes, durante y después de cada transacción.
+                        </p>
+                    </div>
+
+                    <div class="why-cards">
+                        <div class="why-card reveal delay-0">
+                            <span class="why-number" aria-hidden="true">01</span>
+                            <h3 data-i18n="why-1-title">Atención Personalizada</h3>
+                            <p data-i18n="why-1-desc">Cada cliente es único. Escucho tus metas y construyo una estrategia 100% adaptada a tu situación.</p>
+                        </div>
+                        <div class="why-card reveal delay-1">
+                            <span class="why-number" aria-hidden="true">02</span>
+                            <h3 data-i18n="why-2-title">Conocimiento del Mercado</h3>
+                            <p data-i18n="why-2-desc">Más de 8 años navegando el dinámico mercado de Miami. Sé cuándo comprar, cuándo negociar y cómo ganar.</p>
+                        </div>
+                        <div class="why-card reveal delay-3">
+                            <span class="why-number" aria-hidden="true">03</span>
+                            <h3 data-i18n="why-3-title">Comunicación Transparente</h3>
+                            <p data-i18n="why-3-desc">Sin sorpresas. Te mantengo informado en cada etapa con honestidad y claridad que te da paz mental.</p>
+                        </div>
+                        <div class="why-card reveal delay-4">
+                            <span class="why-number" aria-hidden="true">04</span>
+                            <h3 data-i18n="why-4-title">Red Profesional Premium</h3>
+                            <p data-i18n="why-4-desc">Acceso a listados exclusivos, prestamistas de confianza y una red de contactos que abre puertas.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- ============================================================
+             BUYER / SELLER SERVICES SECTION
+             Two panels side by side, separated by logo divider.
+        ============================================================ -->
+        <section class="services" id="servicios" aria-label="Servicios para compradores y vendedores">
+            <div class="container-wide">
+
+                <header class="section-header reveal">
+                    <p class="section-label" data-i18n="srv-label">Lo que Ofrezco</p>
+                    <h2 class="section-title" data-i18n-html="srv-title">Servicios para<br><em>Compradores y Vendedores</em></h2>
+                </header>
+
+                <div class="services-panels">
+
+                    <!-- Buyers Panel -->
+                    <div class="services-panel services-panel--light reveal-left">
+                        <div class="panel-header">
+                            <div class="panel-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                                    <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/>
+                                    <polyline points="9,22 9,12 15,12 15,22"/>
+                                </svg>
+                            </div>
+                            <h3 data-i18n="srv-buyers">Para Compradores</h3>
+                        </div>
+                        <ul class="panel-list">
+                            <li data-i18n="srv-buy-1">Búsqueda personalizada de propiedades</li>
+                            <li data-i18n="srv-buy-2">Análisis comparativo de mercado (CMA)</li>
+                            <li data-i18n="srv-buy-3">Coordinación con prestamistas hipotecarios</li>
+                            <li data-i18n="srv-buy-4">Negociación estratégica a tu favor</li>
+                            <li data-i18n="srv-buy-5">Inspecciones y Due Diligence</li>
+                            <li data-i18n="srv-buy-6">Acompañamiento hasta el cierre</li>
+                            <li data-i18n="srv-buy-7">Asesoría post-compra sin costo adicional</li>
+                        </ul>
+                        <a href="#contacto" class="btn btn-gold" data-i18n="srv-btn-buy">Quiero Comprar</a>
+                    </div>
+
+                    <!-- Logo divider -->
+                    <div class="services-divider" aria-hidden="true">
+                        <div class="divider-line"></div>
+                        <img src="Logo.PNG" alt="" class="divider-logo" />
+                        <div class="divider-line"></div>
+                    </div>
+
+                    <!-- Sellers Panel -->
+                    <div class="services-panel services-panel--dark reveal-right">
+                        <div class="panel-header">
+                            <div class="panel-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                                    <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/>
+                                    <polyline points="17 6 23 6 23 12"/>
+                                </svg>
+                            </div>
+                            <h3 data-i18n="srv-sellers">Para Vendedores</h3>
+                        </div>
+                        <ul class="panel-list">
+                            <li data-i18n="srv-sell-1">Valuación profesional de tu propiedad</li>
+                            <li data-i18n="srv-sell-2">Estrategia de precio basada en datos</li>
+                            <li data-i18n="srv-sell-3">Fotografía y marketing de alto nivel</li>
+                            <li data-i18n="srv-sell-4">Listing en MLS y plataformas premium</li>
+                            <li data-i18n="srv-sell-5">Gestión de visitas y showings</li>
+                            <li data-i18n="srv-sell-6">Negociación de ofertas con experiencia</li>
+                            <li data-i18n="srv-sell-7">Cierre seguro y coordinado</li>
+                        </ul>
+                        <a href="#contacto" class="btn btn-outline-light" data-i18n="srv-btn-sell">Quiero Vender</a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ============================================================
+             TESTIMONIALS SECTION
+             Auto-advancing slider. Touch/swipe supported on mobile.
+        ============================================================ -->
+        <section class="testimonials" id="testimonios" aria-label="Testimonios de clientes">
+            <div class="container">
+
+                <header class="section-header reveal">
+                    <p class="section-label" data-i18n="test-label">Lo que Dicen</p>
+                    <h2 class="section-title section-title--light" data-i18n-html="test-title">Palabras de<br><em>Mis Clientes</em></h2>
+                </header>
+
+                <div class="testimonials-slider" role="region" aria-label="Carrusel de testimonios">
+                    <div class="testimonials-track" id="testimonialsTrack">
+
+                        <div class="testimonial-slide">
+                            <div class="testimonial-card">
+                                <div class="testimonial-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                                <blockquote data-i18n="test-1-quote">
+                                    "Aime nos acompañó en cada paso de la compra de nuestra primera casa en Miami.
+                                    Su paciencia, conocimiento y dedicación hicieron que un proceso complicado
+                                    se sintiera seguro y hasta emocionante. ¡La recomiendo con los ojos cerrados!"
+                                </blockquote>
+                                <footer class="testimonial-author">
+                                    <div class="author-avatar" aria-hidden="true">MC</div>
+                                    <div>
+                                        <strong>María &amp; Carlos Rodríguez</strong>
+                                        <span data-i18n="test-1-role">Compradores &middot; Doral, FL</span>
+                                    </div>
+                                </footer>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-slide">
+                            <div class="testimonial-card">
+                                <div class="testimonial-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                                <blockquote data-i18n="test-2-quote">
+                                    "Vendí mi casa en Coral Gables en menos de 3 semanas y al precio que pedía.
+                                    Aime tiene una estrategia de marketing que funciona de verdad.
+                                    Profesional, honesta y siempre disponible. No busques más."
+                                </blockquote>
+                                <footer class="testimonial-author">
+                                    <div class="author-avatar" aria-hidden="true">LM</div>
+                                    <div>
+                                        <strong>Laura Martínez</strong>
+                                        <span data-i18n="test-2-role">Vendedora &middot; Coral Gables, FL</span>
+                                    </div>
+                                </footer>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-slide">
+                            <div class="testimonial-card">
+                                <div class="testimonial-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                                <blockquote data-i18n="test-3-quote">
+                                    "Como inversionista, necesito una agente que entienda números y oportunidades.
+                                    Aime no solo entiende el mercado — lo domina. Ya hemos cerrado tres
+                                    propiedades juntos y cada vez es mejor la experiencia."
+                                </blockquote>
+                                <footer class="testimonial-author">
+                                    <div class="author-avatar" aria-hidden="true">JP</div>
+                                    <div>
+                                        <strong>Jorge Pérez</strong>
+                                        <span data-i18n="test-3-role">Inversionista &middot; Miami Beach, FL</span>
+                                    </div>
+                                </footer>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-slide">
+                            <div class="testimonial-card">
+                                <div class="testimonial-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                                <blockquote data-i18n="test-4-quote">
+                                    "Llegué a Miami sin conocer nada del mercado inmobiliario aquí.
+                                    Aime fue más que una agente — fue nuestra guía y nuestra tranquilidad.
+                                    Encontramos el hogar perfecto para nuestra familia gracias a ella."
+                                </blockquote>
+                                <footer class="testimonial-author">
+                                    <div class="author-avatar" aria-hidden="true">AF</div>
+                                    <div>
+                                        <strong>Ana Fernández</strong>
+                                        <span data-i18n="test-4-role">Compradora &middot; Kendall, FL</span>
+                                    </div>
+                                </footer>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="slider-controls">
+                        <button type="button" class="slider-btn" id="sliderPrev" aria-label="Testimonio anterior">&#8592;</button>
+                        <div class="slider-dots" id="sliderDots" role="tablist" aria-label="Ir al testimonio"></div>
+                        <button type="button" class="slider-btn" id="sliderNext" aria-label="Testimonio siguiente">&#8594;</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ============================================================
+             CONTACT / CONSULTATION FORM SECTION
+             Two columns: contact info + agent image | form
+        ============================================================ -->
+        <section class="contact" id="contacto" aria-label="Formulario de contacto">
+            <div class="container">
+                <div class="contact-grid">
+
+                    <!-- Contact info column -->
+                    <div class="contact-info reveal-left">
+                        <p class="section-label" data-i18n="contact-label">Hablemos</p>
+                        <h2 class="section-title" data-i18n-html="contact-title">Agenda tu<br><em>Consulta Gratuita</em></h2>
+                        <div class="gold-rule"></div>
+                        <p class="contact-desc" data-i18n="contact-desc">
+                            Dar el primer paso hacia tu próxima propiedad no tiene que ser difícil.
+                            Cuéntame tu situación y construimos juntos el camino hacia tu meta.
+                        </p>
+
+                        <div class="contact-methods">
+                            <a href="tel:+13057813612" class="contact-method">
+                                <span class="method-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                        <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.7 12.07 19.79 19.79 0 011.65 3.5 2 2 0 013.63 1.35h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.91 8.95a16 16 0 006.29 6.29l.97-.97a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+                                    </svg>
+                                </span>
+                                <div>
+                                    <strong data-i18n="contact-phone-label">Teléfono</strong>
+                                    <span>(305) 781-3612</span>
+                                </div>
+                            </a>
+
+                            <a href="mailto:aime@lifestylerealty.com" class="contact-method">
+                                <span class="method-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                        <polyline points="22,6 12,13 2,6"/>
+                                    </svg>
+                                </span>
+                                <div>
+                                    <strong data-i18n="contact-email-label">Correo</strong>
+                                    <span>aime@lifestylerealty.com</span>
+                                </div>
+                            </a>
+
+                            <a href="https://wa.me/13057813612" class="contact-method" target="_blank" rel="noopener">
+                                <span class="method-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                        <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/>
+                                    </svg>
+                                </span>
+                                <div>
+                                    <strong data-i18n="contact-wa-label">WhatsApp</strong>
+                                    <span data-i18n="contact-wa-sub">Escríbeme directo</span>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="contact-agent-img">
+                            <img src="69D2F321-DB20-4BBD-B312-BFFF2319612E_1_105_c.jpeg"
+                                 alt="Aime Guerra" />
+                        </div>
+                    </div>
+
+                    <!-- Form column -->
+                    <div class="contact-form-wrapper reveal-right">
+
+                        <form class="contact-form" id="contactForm" novalidate aria-label="Formulario de consulta">
+                            <h3 data-i18n="form-title">Envíame un Mensaje</h3>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="nombre">
+                                        <span data-i18n="form-name-label">Nombre</span>
+                                        <span aria-hidden="true"> *</span>
+                                    </label>
+                                    <input type="text" id="nombre" name="nombre"
+                                           placeholder="Tu nombre completo" required
+                                           autocomplete="name"
+                                           data-i18n-placeholder="form-name-placeholder" />
+                                </div>
+                                <div class="form-group">
+                                    <label for="telefono">
+                                        <span data-i18n="form-phone-label">Teléfono</span>
+                                        <span aria-hidden="true"> *</span>
+                                    </label>
+                                    <input type="tel" id="telefono" name="telefono"
+                                           placeholder="+1 (305) 000-0000" required
+                                           autocomplete="tel"
+                                           data-i18n-placeholder="form-phone-placeholder" />
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">
+                                    <span data-i18n="form-email-label">Correo electrónico</span>
+                                    <span aria-hidden="true"> *</span>
+                                </label>
+                                <input type="email" id="email" name="email"
+                                       placeholder="tucorreo@ejemplo.com" required
+                                       autocomplete="email"
+                                       data-i18n-placeholder="form-email-placeholder" />
+                            </div>
+
+                            <div class="form-group">
+                                <label for="interes">
+                                    <span data-i18n="form-interest-label">¿Qué te interesa?</span>
+                                    <span aria-hidden="true"> *</span>
+                                </label>
+                                <select id="interes" name="interes" required>
+                                    <option value="" disabled selected data-i18n="form-interest-default">Selecciona una opción</option>
+                                    <option value="comprar" data-i18n="form-interest-buy">Quiero Comprar una Propiedad</option>
+                                    <option value="vender"  data-i18n="form-interest-sell">Quiero Vender mi Propiedad</option>
+                                    <option value="invertir" data-i18n="form-interest-invest">Busco Invertir en Bienes Raíces</option>
+                                    <option value="alquilar" data-i18n="form-interest-rent">Busco Propiedades en Alquiler</option>
+                                    <option value="otro"    data-i18n="form-interest-other">Otro / Consulta General</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="presupuesto">
+                                    <span data-i18n="form-budget-label">Presupuesto aproximado</span>
+                                </label>
+                                <select id="presupuesto" name="presupuesto">
+                                    <option value="" disabled selected data-i18n="form-budget-default">¿Cuál es tu rango?</option>
+                                    <option value="bajo300"  data-i18n="form-budget-1">Menos de $300,000</option>
+                                    <option value="300-500"  data-i18n="form-budget-2">$300,000 – $500,000</option>
+                                    <option value="500-800"  data-i18n="form-budget-3">$500,000 – $800,000</option>
+                                    <option value="800-1.2m" data-i18n="form-budget-4">$800,000 – $1,200,000</option>
+                                    <option value="mas1.2m"  data-i18n="form-budget-5">Más de $1,200,000</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="mensaje">
+                                    <span data-i18n="form-msg-label">Mensaje</span>
+                                </label>
+                                <textarea id="mensaje" name="mensaje" rows="4"
+                                          placeholder="Cuéntame más sobre lo que buscas..."
+                                          data-i18n-placeholder="form-msg-placeholder"></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-gold btn-full" data-i18n="form-submit">
+                                Enviar Mensaje
+                            </button>
+
+                            <p class="form-note" data-i18n="form-note">
+                                Tu información es confidencial y nunca será compartida con terceros.
+                            </p>
+                        </form>
+
+                        <!-- Shown after successful submission -->
+                        <div class="form-success" id="formSuccess" aria-live="polite" aria-hidden="true">
+                            <div class="success-check" aria-hidden="true">✓</div>
+                            <h3 data-i18n="form-success-title">¡Mensaje Enviado!</h3>
+                            <p data-i18n="form-success-msg">Gracias por contactarme. Te responderé dentro de las próximas 24 horas.</p>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- ============================================================
+         FOOTER
+         Brand summary, navigation, contact details, copyright.
+    ============================================================ -->
+    <footer class="footer" aria-label="Pie de página">
+
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+
+                    <div class="footer-brand">
+                        <img src="Logo.PNG" alt="Lifestyle International Realty" class="footer-logo" />
+                        <p class="footer-tagline" data-i18n="footer-tagline">
+                            Mi misión es acompañarte a encontrar más que una propiedad:
+                            un lugar donde construir tu historia. Con confianza, claridad
+                            y dedicación, estoy contigo en cada paso.
+                        </p>
+                        <div class="footer-social" aria-label="Redes sociales">
+                            <a href="#" class="social-link" aria-label="Instagram">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                                    <circle cx="12" cy="12" r="4"/>
+                                    <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/>
+                                </svg>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Facebook">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                                    <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
+                                </svg>
+                            </a>
+                            <a href="#" class="social-link" aria-label="LinkedIn">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                                    <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/>
+                                    <rect x="2" y="9" width="4" height="12"/>
+                                    <circle cx="4" cy="4" r="2"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <nav class="footer-nav" aria-label="Navegación del pie de página">
+                        <h4 data-i18n="footer-nav-title">Navegación</h4>
+                        <ul>
+                            <li><a href="#sobre-mi"    data-i18n="nav-about">Sobre Mí</a></li>
+                            <li><a href="#propiedades" data-i18n="nav-properties">Propiedades</a></li>
+                            <li><a href="#por-que-yo"  data-i18n="nav-why">Mi Diferencia</a></li>
+                            <li><a href="#servicios"   data-i18n="nav-services">Servicios</a></li>
+                            <li><a href="#testimonios" data-i18n="nav-testimonials">Clientes</a></li>
+                            <li><a href="#contacto"    data-i18n="footer-nav-contact">Contacto</a></li>
+                        </ul>
+                    </nav>
+
+                    <address class="footer-contact">
+                        <h4 data-i18n="footer-contact-title">Contacto</h4>
+                        <p>
+                            <strong>Aime Guerra</strong><br>
+                            <span data-i18n="footer-agent-role">Agente de Bienes Raíces Licenciada</span><br>
+                            Lifestyle International Realty
+                        </p>
+                        <p>
+                            <a href="tel:+13057813612">(305) 781-3612</a><br>
+                            <a href="mailto:aime@lifestylerealty.com">aime@lifestylerealty.com</a>
+                        </p>
+                        <p data-i18n="footer-location">Miami, Florida &middot; Sur de la Florida</p>
+                    </address>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <p data-i18n="footer-copyright">&copy; 2025 Aime Guerra &middot; Lifestyle International Realty. Todos los derechos reservados.</p>
+                <p data-i18n="footer-license">Agente de Bienes Raíces Licenciada en el Estado de Florida</p>
+            </div>
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
